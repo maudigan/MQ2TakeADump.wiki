@@ -2,7 +2,7 @@
 MQ2TakeADump is a Macroquest plugin that helps you record data from live. It can output doors, groundspawns, objects, NPCs, current zone information, zonepoints and NPC pathing. You can record them all at once or one at a time.
 
 ## Output
-Output will be placed in the folder you are running MacroQuest from. The filename will be the zone shortname, a description of the dump type, and a timestamp of when it was started. The target/path dumps will also have the NPCs name.
+Output will be placed in the folder you are running MacroQuest from in a "\Dumps" subdirectory. The filename will be the zone shortname, a description of the dump type, and a timestamp of when it was started. The target/path dumps will also have the NPCs name.
 
 The data is in CSV format. Each column has a comma between them and each row has a carriage return between them. numerical data is included in a raw format, boolean are _true_ or _false_, strings are surrounded by double quotes.
 
