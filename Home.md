@@ -8,7 +8,7 @@ The data is in CSV format. Each column has a comma between them and each row has
 
 The first row is a description of the column. The second row is a description of the datatype.
 
-## /takeadump [all|ground|door|npc|myzone|zonepoint|target]
+## /takeadump [all|ground|door|npc|myzone|zonepoint|target|path]
 ### /takeadump all
 ### /takeadump 
 With no parameters or an _all_ parameter it will record **all** types of data except the _target_ type. That one has to be explicitly requested because it requires you to target each NPC to record.
