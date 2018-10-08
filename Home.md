@@ -8,12 +8,14 @@ The data is in CSV format. Each column has a comma between them and each row has
 
 The first row is a description of the column. The second row is a description of the datatype.
 
-## /takeadump [all|ground|door|npc|myzone|zonepoint|target|path]
+## /takeadump [all|ground|object|door|npc|myzone|zonepoint|target|path]
 ### /takeadump all
 ### /takeadump 
 With no parameters or an _all_ parameter it will record **all** types of data except the _target_ type. That one has to be explicitly requested because it requires you to target each NPC to record.
 ### /takeadump ground
-With the _ground_ parameter all of the ground spawn items will be dumped. This includes tradeskill containers (like an oven), interactive objects, items players dropped and items that spawn like berries, herbs, etc.
+With the _ground_ parameter all of the ground spawn items will be dumped. This **excludes** tradeskill containers (like an oven) and interactive objects, but **includes** items players dropped and items that spawn like berries, herbs, etc.
+### /takeadump object
+With the _object_ parameter all of the ground spawn items will be dumped. This **includes** tradeskill containers (like an oven) and interactive objects, but **excludes** items players dropped and items that spawn like berries, herbs, etc.
 ### /takeadump door
 With the _door_ parameter all of the doors in the zone.
 ### /takeadump myzone
