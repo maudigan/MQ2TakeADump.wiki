@@ -11,7 +11,7 @@ The first row is a description of the column. The second row is a description of
 ## /takeadump [all|ground|object|door|npc|myzone|zonepoint|target|path|merchant]
 ### /takeadump all
 ### /takeadump 
-With no parameters or an _all_ parameter it will record **all** types of data except the _target_ type. That one has to be explicitly requested because it requires you to target each NPC to record.
+With no parameters or an _all_ parameter it will record **all** types of data except the _target_ or _merchant_ types. That one has to be explicitly requested because it requires you to target each NPC to record.
 ### /takeadump ground
 With the _ground_ parameter all of the ground spawn items will be dumped. This **excludes** tradeskill containers (like an oven) and interactive objects, but **includes** items players dropped and items that spawn like berries, herbs, etc.
 
