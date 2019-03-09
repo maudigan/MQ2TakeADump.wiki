@@ -34,3 +34,6 @@ initial: the first point
 heading change: every time the targets heading changes
 aggro: if your target has a target, those points will be labeled _aggro_
 looped: when the target returns to its original X, Y, Z and heading it will be labeled "looped_
+
+### /takeadump merchant
+With the _merchant_ parameter all of the items of the current merchant window will be dumped. Naturally you must have a merchant window open. 
