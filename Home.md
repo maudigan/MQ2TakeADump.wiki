@@ -8,6 +8,21 @@ The data is in CSV format. Each column has a comma between them and each row has
 
 The first row is a description of the column. The second row is a description of the datatype.
 
+## ${TAD} TLO
+Use the "/takeadump [tstart|treset|tpause|tcontinue]" commands to interact with the timer
+### ${TAD.Seconds}
+Returns how many seconds the timer has been running.
+
+### ${TAD.SecondsReset}
+Returns how many seconds the timer has been running and then resets it back to 0.
+
+### ${TAD.Milliseconds}
+Returns how many milliseconds the timer has been running.
+
+### ${TAD.MillisecondsReset}
+Returns how many milliseconds the timer has been running and then resets it back to 0.
+
+
 ## /takeadump [tstart|treset|tpause|tcontinue]
 ### /takeadump tstart
 Starts a timer (access it with the TAD TLO).
