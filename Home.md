@@ -8,6 +8,19 @@ The data is in CSV format. Each column has a comma between them and each row has
 
 The first row is a description of the column. The second row is a description of the datatype.
 
+## /takeadump [tstart|treset|tpause|tcontinue]
+### /takeadump tstart
+Starts a timer (access it with the TAD TLO).
+
+### /takeadump tpause
+Pauses the timer.
+
+### /takeadump treset
+Resets the timer back to 0.
+
+### /takeadump tcontinue
+Unpauses the timer. It doesn't pick back up where it left off, it jumps forward as if it was never paused.
+
 ## /takeadump [all|ground|object|door|npc|myzone|zonepoint|target|path|merchant]
 ### /takeadump all
 ### /takeadump 
